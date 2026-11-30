@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://dixfidg0xed1r" path="res://scenes/interactables/falling_platform.tscn" id="7_ace8g"]
 [ext_resource type="PackedScene" uid="uid://bearqgwsvbopq" path="res://scenes/interactables/fan.tscn" id="7_esddj"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4tcl0"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_80f0i"]
 texture = ExtResource("2_80f0i")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -313,7 +313,7 @@ texture = ExtResource("2_80f0i")
 
 [sub_resource type="TileSet" id="TileSet_8vrlf"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_4tcl0")
+sources/0 = SubResource("TileSetAtlasSource_80f0i")
 
 [node name="LevelRoot" type="Node2D" unique_id=840793437]
 texture_filter = 1

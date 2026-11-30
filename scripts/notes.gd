@@ -1,12 +1,17 @@
-# 5 More levels
-
 # Change winning condition: Collect enough collectibles -> allow player to pass level by touching the flag, else, the flag wont respond
 
-# UI, menu for the game
+# UI, menu for the game (only Level Select menu left)
 
-# Background moving down + Confetti when reached checkpoint
 
-# Screenshake when interactables 
+
+
+
+
+
+
+
+
+
 
 # Longer levels, like mario?
 

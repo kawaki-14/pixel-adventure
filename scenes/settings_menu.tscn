@@ -1,0 +1,217 @@
+[gd_scene format=3 uid="uid://bui2ooemttppx"]
+
+[ext_resource type="FontFile" uid="uid://cf0k5bmg2iil0" path="res://assets/Fonts/Square-Black.ttf" id="1_cr101"]
+[ext_resource type="Script" uid="uid://x2843fn7a5tj" path="res://scripts/settings_menu.gd" id="1_wswnh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
+bg_color = Color(0.12941177, 0.14509805, 0.16078432, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.49411765, 0, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_05p07"]
+load_path = "res://.godot/imported/Close.png-77c8eb906e66589004645df3974b508b.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5gy4"]
+content_margin_left = 171.0
+content_margin_right = 171.0
+bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8vrlf"]
+content_margin_left = 171.0
+content_margin_right = 171.0
+bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+
+[node name="SettingsMenu" type="CanvasLayer" unique_id=912041204]
+script = ExtResource("1_wswnh")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=759313921]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.49803922)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=617976633]
+custom_minimum_size = Vector2(400, 300)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -422.5
+offset_top = -245.5
+offset_right = 422.5
+offset_bottom = 245.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1vivr")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=386400398]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=717925231]
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1868957967]
+layout_mode = 2
+alignment = 1
+
+[node name="Title" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=1720727504]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 64
+text = "SETTINGS"
+horizontal_alignment = 1
+
+[node name="CloseBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=308534121]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 32)
+layout_mode = 2
+icon = SubResource("CompressedTexture2D_05p07")
+icon_alignment = 1
+expand_icon = true
+
+[node name="TabContainer" type="TabContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=554167233]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_v5gy4")
+theme_override_styles/tab_selected = SubResource("StyleBoxFlat_8vrlf")
+tab_alignment = 1
+current_tab = 0
+
+[node name="Audio" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=2068857784]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 16
+metadata/_tab_index = 0
+
+[node name="AudioContents" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio" unique_id=1958256417]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="MasterVolume" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=1235766470]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 48
+text = "Master Volume"
+
+[node name="MasterSlider" type="HSlider" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=124334119]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 24)
+layout_mode = 2
+step = 10.0
+value = 100.0
+
+[node name="BGMVolume" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=1216762645]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 48
+text = "BGM Volume"
+
+[node name="BGMSlider" type="HSlider" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=332979044]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 24)
+layout_mode = 2
+step = 10.0
+value = 100.0
+
+[node name="Controls" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=272780475]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 16
+metadata/_tab_index = 1
+
+[node name="ControlsGrid" type="GridContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls" unique_id=1971199677]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="Left" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=790083356]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 48
+text = "Move Left"
+
+[node name="LeftBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=1660101213]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 32)
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 32
+text = "A"
+
+[node name="Right" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=992418346]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 48
+text = "Move Right"
+
+[node name="RightBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=1525950913]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 32)
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 32
+text = "D"
+
+[node name="Jump" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=1655118959]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 48
+text = "Jump"
+
+[node name="JumpBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=465629902]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 32)
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 32
+text = "W"
+
+[node name="QuitBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1572576036]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 32)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 32
+text = "QUIT GAME"
+
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/Header/CloseBtn" to="." method="_on_close_btn_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid/LeftBtn" to="." method="_on_left_btn_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid/RightBtn" to="." method="_on_right_btn_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid/JumpBtn" to="." method="_on_jump_btn_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/QuitBtn" to="." method="_on_quit_btn_pressed"]

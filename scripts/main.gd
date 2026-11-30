@@ -4,11 +4,11 @@ extends Node2D
 
 const path_begin = "res://scenes/levels/level"
 var current_level_root: Node = null
-var level: int = 9
+var level: int = 1
 var score: int = 0
 
 func _ready() -> void:
-	#$BGM.play()
+	$BGM.play()
 	fade.modulate.a = 1.0
 	current_level_root = get_node("LevelRoot")
 	await _load_level(level, true)

@@ -33,4 +33,5 @@ func _shake_entire_platform() -> void:
 func _on_timer_timeout() -> void:
 	is_falling = true
 	$Pop.play()
+	SignalBus.camera_shake_requested.emit(0.25)
 	position = initial_pos
