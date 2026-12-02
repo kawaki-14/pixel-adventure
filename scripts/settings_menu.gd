@@ -3,14 +3,11 @@ extends CanvasLayer
 @export var master_bus_name: String = "Master"
 @export var bgm_bus_name: String = "BGM"
 
-# Unique Name references for UI components (bypasses container hierarchy paths).
 @onready var master_slider: HSlider = %MasterSlider
 @onready var bgm_slider: HSlider = %BGMSlider
-
 @onready var left_btn: Button = %LeftBtn
 @onready var right_btn: Button = %RightBtn
 @onready var jump_btn: Button = %JumpBtn
-
 @onready var close_button: Button = %CloseBtn
 @onready var quit_button: Button = %QuitBtn
 
@@ -40,6 +37,13 @@ func _ready() -> void:
 	_update_button_text(left_btn, "move_left")
 	_update_button_text(right_btn, "move_right")
 	_update_button_text(jump_btn, "jump")
+
+	# Disable focus mode on buttons to prevent UI focus navigation interference.
+	left_btn.focus_mode = Control.FOCUS_NONE
+	right_btn.focus_mode = Control.FOCUS_NONE
+	jump_btn.focus_mode = Control.FOCUS_NONE
+	if close_button: close_button.focus_mode = Control.FOCUS_NONE
+	if quit_button: quit_button.focus_mode = Control.FOCUS_NONE
 
 func open_menu() -> void:
 	show()
@@ -78,6 +82,9 @@ func _start_rebinding(btn: Button, action_name: String) -> void:
 	action_to_rebind = action_name
 	button_being_rebound = btn
 	btn.text = "Press Key..."
+	
+	# Release UI focus when entering rebinding mode.
+	get_viewport().gui_release_focus()
 
 func _update_button_text(btn: Button, action_name: String) -> void:
 	if not btn:
@@ -88,9 +95,13 @@ func _update_button_text(btn: Button, action_name: String) -> void:
 	else:
 		btn.text = "None"
 
-func _unhandled_input(event: InputEvent) -> void:
-	# 1. If currently in key rebinding mode, assign the new key.
+func _input(event: InputEvent) -> void:
+	# 1. Handle key rebinding using _input to intercept keys before GUI consumes them.
 	if action_to_rebind != "" and event is InputEventKey and event.is_pressed():
+		# Ignore echo events when a key is held down.
+		if event.is_echo():
+			return
+
 		InputMap.action_erase_events(action_to_rebind)
 		InputMap.action_add_event(action_to_rebind, event)
 		_update_button_text(button_being_rebound, action_to_rebind)
@@ -100,8 +111,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		return
 
-	# 2. Toggle settings popup on ESC key press (ui_cancel action).
-	if event.is_action_pressed("ui_cancel"):
+	# 2. Toggle settings menu on ESC key press (ui_cancel action).
+	if event.is_action_pressed("ui_cancel") and action_to_rebind == "":
 		if visible:
 			close_menu()
 		else:
