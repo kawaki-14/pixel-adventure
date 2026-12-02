@@ -368,18 +368,18 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8f371"]
-size = Vector2(20.333334, 1)
+size = Vector2(18.333334, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3gbww"]
-size = Vector2(21, 24)
+size = Vector2(19, 24)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lj0oc"]
-size = Vector2(20.333334, 24.333336)
+size = Vector2(18.333332, 24.000002)
 
 [node name="Trunk" unique_id=283602171 instance=ExtResource("1_i7ko1")]
 scale = Vector2(3, 3)
 script = ExtResource("2_62vcd")
-shoot_interval = 0.2
+shoot_interval = 0.25
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=120081834]
 sprite_frames = SubResource("SpriteFrames_yxhux")
@@ -394,7 +394,7 @@ position = Vector2(-0.5, 4)
 shape = SubResource("RectangleShape2D_3gbww")
 
 [node name="CollisionShape2D" parent="." index="3" unique_id=1814119240]
-position = Vector2(-0.5000005, 3.8333335)
+position = Vector2(-0.5, 4.000001)
 shape = SubResource("RectangleShape2D_lj0oc")
 
 [node name="EdgeChecker" parent="." index="4" unique_id=670432625]

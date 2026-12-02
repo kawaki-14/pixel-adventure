@@ -1,6 +1,6 @@
 extends "res://scripts/enemies/enemies_base.gd"
 
-@export var shoot_interval: float = 0.2
+@export var shoot_interval: float = 0.25
 
 @onready var projectile: PackedScene = preload("res://scenes/enemies/trunk_projectile.tscn")
 @onready var shoot_timer: float = shoot_interval 

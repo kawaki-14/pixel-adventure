@@ -1,7 +1,7 @@
 extends StaticBody2D
 
-var fire_duration = 2.0
-var fire_delay = 0.15
+var fire_duration = 1.75
+var fire_delay = 0.175
 var is_active = false
 
 func _ready() -> void:

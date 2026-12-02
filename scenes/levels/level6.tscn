@@ -373,9 +373,7 @@ position = Vector2(1034, 294)
 
 [node name="Fan" parent="Interactables" unique_id=838486963 instance=ExtResource("8_rkkp2")]
 position = Vector2(289, 708)
-wind_velocity = Vector2(0, -250)
 wind_size = Vector2(32, 170)
-initial_wait_time = 0.0
 
 [node name="Traps" type="Node2D" parent="." unique_id=1999716300]
 

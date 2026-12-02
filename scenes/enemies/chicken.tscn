@@ -253,10 +253,10 @@ animations = [{
 size = Vector2(20.333334, 1.0000005)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tcr5t"]
-size = Vector2(22.333334, 26.666668)
+size = Vector2(21.333336, 26.666668)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_otr4f"]
-size = Vector2(21, 26.666668)
+size = Vector2(20.333334, 27)
 
 [node name="Chicken" unique_id=283602171 instance=ExtResource("1_omgdj")]
 scale = Vector2(3, 3)
@@ -273,11 +273,11 @@ position = Vector2(0.49999952, -10.166668)
 shape = SubResource("RectangleShape2D_hdo10")
 
 [node name="HitBoxCol" parent="HitBox" parent_id_path=PackedInt32Array(1863414196) index="0" unique_id=803714912]
-position = Vector2(0.5000005, 3.6666667)
+position = Vector2(0.3333335, 3.6666667)
 shape = SubResource("RectangleShape2D_tcr5t")
 
 [node name="CollisionShape2D" parent="." index="3" unique_id=1814119240]
-position = Vector2(0.5, 3.6666667)
+position = Vector2(0.5000005, 3.5)
 shape = SubResource("RectangleShape2D_otr4f")
 
 [node name="EdgeChecker" parent="." index="4" unique_id=670432625]

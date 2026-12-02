@@ -338,7 +338,7 @@ tile_map_data = PackedByteArray("AAAAAAwAAAACAAkAAAAAAAsAAAACAAkAAAAAAAoAAAACAAk
 tile_set = SubResource("TileSet_8vrlf")
 
 [node name="Player" parent="." unique_id=433239462 instance=ExtResource("3_jmx14")]
-position = Vector2(136, 520)
+position = Vector2(320, 87)
 
 [node name="Void" parent="." unique_id=1589839246 instance=ExtResource("5_a5rnb")]
 
@@ -359,4 +359,4 @@ position = Vector2(1071, 528)
 position = Vector2(897, 237)
 
 [node name="Chicken" parent="Enemies" unique_id=700662955 instance=ExtResource("9_2mu0v")]
-position = Vector2(647, 554)
+position = Vector2(317, 568)
