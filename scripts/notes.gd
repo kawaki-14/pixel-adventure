@@ -1,8 +1,16 @@
-# Change winning condition: Collect enough collectibles -> allow player to pass level by touching the flag, else, the flag wont respond
+# Collect fruits to unlock skins in shop
 
-# UI, menu for the game (only Level Select menu left)
+# Level Select menu
 
+# Add "Return to main menu" button in the settings menu
 
+# Pop up to confirm when clicked "Quit game"
+
+# Pop up when clear all levels: "Thanks for playing" -> return to main menu / quit game
+
+# Save game/progress, save unlocked levels, skins, number of each fruits
+
+# Log player's statistics: time clear/level, lost at level?
 
 
 
@@ -14,8 +22,6 @@
 
 
 # Longer levels, like mario?
-
-# Log player's statistics: times/level, lost at level?
 
 # Wall jump?
 

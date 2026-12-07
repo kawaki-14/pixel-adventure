@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://6pf0d3rcfduf"]
 
-[ext_resource type="Texture2D" uid="uid://ckq8bvubd58s3" path="res://assets/Background/Gray.png" id="1_esddj"]
+[ext_resource type="Texture2D" uid="uid://drjlunito0ida" path="res://assets/Background/Purple.png" id="1_80f0i"]
 [ext_resource type="Texture2D" uid="uid://ci37utmjka5gm" path="res://assets/Terrain/Terrain (16x16).png" id="2_80f0i"]
 [ext_resource type="PackedScene" uid="uid://bcyip4ow0l61y" path="res://scenes/player.tscn" id="3_1na5m"]
 [ext_resource type="PackedScene" uid="uid://bpvyl1uxwrgob" path="res://scenes/flag.tscn" id="4_xkdka"]
@@ -330,7 +330,7 @@ offset_left = 48.0
 offset_top = 48.0
 offset_right = 1248.0
 offset_bottom = 720.0
-texture = ExtResource("1_esddj")
+texture = ExtResource("1_80f0i")
 stretch_mode = 1
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=826067347]
