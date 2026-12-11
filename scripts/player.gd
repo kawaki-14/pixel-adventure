@@ -2,9 +2,15 @@ extends CharacterBody2D
 
 signal player_died
 
+@export var virtual_guy_frames: SpriteFrames
+@export var pink_man_frames: SpriteFrames
+@export var mask_dude_frames: SpriteFrames
+@export var ninja_frog_frames: SpriteFrames
+
 const SPEED = 300.0
 const ACCELERATION = 3750.0
 const JUMP_VELOCITY = -850.0
+
 var jumps_left = 0
 var launch_timer: float = 0.0
 var manipulated_velocity: Vector2
@@ -13,9 +19,37 @@ var was_on_floor = true
 var reached_checkpoint = false
 var is_launched = false
 
+@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+
+func _ready() -> void:
+	_apply_equipped_skin()
+	
+	if SignalBus.has_signal("skin_changed") and not SignalBus.skin_changed.is_connected(_apply_equipped_skin):
+		SignalBus.skin_changed.connect(_apply_equipped_skin)
+
+func _apply_equipped_skin() -> void:
+	var skin_map: Dictionary = {
+		"virtual_guy": virtual_guy_frames,
+		"pink_man": pink_man_frames,
+		"mask_dude": mask_dude_frames,
+		"ninja_frog": ninja_frog_frames
+	}
+	
+	var target_frames: SpriteFrames = skin_map.get(SignalBus.equipped_skin, virtual_guy_frames)
+	if not target_frames:
+		push_warning("Missing SpriteFrames for skin: " + str(SignalBus.equipped_skin))
+		return
+	
+	var current_anim: StringName = animated_sprite.animation
+	animated_sprite.sprite_frames = target_frames
+	
+	if target_frames.has_animation(current_anim):
+		animated_sprite.play(current_anim)
+	elif target_frames.has_animation("idle"):
+		animated_sprite.play("idle")
 
 func _physics_process(delta: float) -> void:
-	# Handle dead
+	# Handle dead state
 	if is_killed:
 		velocity.x = 0
 		velocity.y = 0
@@ -23,14 +57,14 @@ func _physics_process(delta: float) -> void:
 		move_and_slide()
 		return
 	
-	# Handle checkpoint
+	# Handle checkpoint state
 	if reached_checkpoint:
 		velocity.x = 0
 		$RunDustParticles.emitting = false
 		move_and_slide()
 		return
 	
-	# Handle launch by arrows
+	# Handle launch by boost arrows
 	if is_launched:
 		launch_timer -= delta
 		if launch_timer <= 0:
@@ -40,32 +74,33 @@ func _physics_process(delta: float) -> void:
 	
 	# On floor animation
 	if velocity.x != 0 and is_on_floor(): 
-		$AnimatedSprite2D.play("run")
-	else: $AnimatedSprite2D.play("idle")
+		animated_sprite.play("run")
+	else: 
+		animated_sprite.play("idle")
 	
-	# Add the gravity and jump animations
+	# Apply gravity and airborne animations
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-		# When in fans' area, disable gravity
+		# Disable gravity inside fan airflow
 		if manipulated_velocity.y:
 			velocity.y = 0
 		
 		if velocity.y > 0:
-			$AnimatedSprite2D.play("fall")
+			animated_sprite.play("fall")
 		elif jumps_left == 1:
-			$AnimatedSprite2D.play("jump")
+			animated_sprite.play("jump")
 		elif jumps_left == 0:
-			$AnimatedSprite2D.play("double_jump")
+			animated_sprite.play("double_jump")
 	else:
 		jumps_left = 2
 	
-	# Handle landing dust particles 
+	# Handle landing dust particles
 	if is_on_floor() and not was_on_floor:
 		$LandingDustParticlesL.restart()
 		$LandingDustParticlesR.restart()
 	was_on_floor = is_on_floor()
 	
-	# Handle jump and jump dust particles
+	# Handle jump and double jump
 	if Input.is_action_just_pressed("jump"):
 		if jumps_left == 2:
 			jumps_left -= 1
@@ -78,29 +113,29 @@ func _physics_process(delta: float) -> void:
 			$JumpDustParticles.restart()
 			$JumpSound.play()
 	
-	# Get the input direction and handle the movement/deceleration
+	# Handle horizontal movement and deceleration
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction:
 		velocity.x = move_toward(velocity.x, direction * SPEED, ACCELERATION * delta)
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 	
-	# Handle dust particals when running
+	# Handle running dust particles
 	$RunDustParticles.emitting = is_on_floor() and velocity.x != 0
 	
-	# Facing animation & Particles flipping
+	# Flip sprite and particles based on facing direction
 	if direction == 1:
-		$AnimatedSprite2D.flip_h = false
+		animated_sprite.flip_h = false
 		$RunDustParticles.position.x = -8
 		$RunDustParticles.scale.x = 1
 		$JumpDustParticles.scale.x = 1
 	elif direction == -1: 
-		$AnimatedSprite2D.flip_h = true
+		animated_sprite.flip_h = true
 		$RunDustParticles.position.x = 8
 		$RunDustParticles.scale.x = -1
 		$JumpDustParticles.scale.x = -1
 	
-	# Handle velocity when in fans' area
+	# Apply external fan velocity
 	velocity += manipulated_velocity
 	
 	move_and_slide()
@@ -111,12 +146,12 @@ func die() -> void:
 	
 	SignalBus.camera_shake_requested.emit(0.5)
 	
-	$AnimatedSprite2D.play("hit")
+	animated_sprite.play("hit")
 	$DeathSound.play()
 	
 	$CollisionShape2D.set_deferred("disabled", true)
 	
-	await $AnimatedSprite2D.animation_finished
+	await animated_sprite.animation_finished
 	if $DeathSound.playing:
 		await $DeathSound.finished
 	
@@ -125,7 +160,7 @@ func die() -> void:
 	queue_free()
 
 func _on_animated_sprite_2d_animation_finished() -> void:
-	pass # Replace with function body.
+	pass
 
 func player_launch():
 	velocity.y = -850.0
@@ -133,8 +168,8 @@ func player_launch():
 
 func checkpoint_reached():
 	reached_checkpoint = true
-	$AnimatedSprite2D.play("disappearing")
-	await $AnimatedSprite2D.animation_finished
+	animated_sprite.play("disappearing")
+	await animated_sprite.animation_finished
 	
 	queue_free()
 

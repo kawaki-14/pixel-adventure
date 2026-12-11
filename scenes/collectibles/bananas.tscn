@@ -182,10 +182,9 @@ animations = [{
 radius = 7.666667
 
 [node name="Bananas" unique_id=719825793 instance=ExtResource("1_rge8f")]
-scale = Vector2(3, 3)
+fruit_group = 1
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=345131937]
-texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_xs62t")
 animation = &"default"
 autoplay = "default"

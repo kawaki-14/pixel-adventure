@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://cgned2sa5t6e5"]
+
+[ext_resource type="Script" uid="uid://06n7d4lo66mv" path="res://scripts/save_menu.gd" id="1_1bd7a"]
+[ext_resource type="Texture2D" uid="uid://blgcg5757tbum" path="res://assets/Menu/Menus, Popups/Savemenu.png" id="2_mgftn"]
+[ext_resource type="Texture2D" uid="uid://bry4g4phjbwsq" path="res://assets/Menu/Buttons/Close.png" id="3_qi7ii"]
+[ext_resource type="Texture2D" uid="uid://dr3tnq8f4krgg" path="res://assets/Menu/Buttons/Close_Pressed.png" id="4_nnj2o"]
+[ext_resource type="Texture2D" uid="uid://ddqwo82hfmhnn" path="res://assets/Menu/Buttons/Close_Hover.png" id="5_y2cc8"]
+[ext_resource type="FontFile" uid="uid://cf0k5bmg2iil0" path="res://assets/Fonts/Square-Black.ttf" id="6_78pur"]
+[ext_resource type="Texture2D" uid="uid://c5wf7n7ssvoxo" path="res://assets/Menu/Buttons/Savemenu_Save_Btn.png" id="7_i8r4w"]
+[ext_resource type="Texture2D" uid="uid://vklvpxd4iq41" path="res://assets/Menu/Buttons/Savemenu_Save_Btn_Pressed.png" id="8_2xqym"]
+[ext_resource type="Texture2D" uid="uid://bx74j82drodkj" path="res://assets/Menu/Buttons/Savemenu_Save_Btn_Hover.png" id="9_woxok"]
+
+[node name="SaveMenu" type="CanvasLayer" unique_id=798999187]
+layer = 20
+script = ExtResource("1_1bd7a")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=331646670]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 0.11764706)
+
+[node name="Panel" type="TextureRect" parent="ColorRect" unique_id=645095357]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -220.0
+offset_right = 320.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_mgftn")
+
+[node name="CloseBtn" type="TextureButton" parent="ColorRect/Panel" unique_id=1068862971]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 570.0
+offset_top = 30.0
+offset_right = 615.0
+offset_bottom = 78.0
+texture_normal = ExtResource("3_qi7ii")
+texture_pressed = ExtResource("4_nnj2o")
+texture_hover = ExtResource("5_y2cc8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SaveLabel" type="Label" parent="ColorRect/Panel" unique_id=556277350]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -78.0
+offset_top = 32.0
+offset_right = 19.0
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 48
+text = "SAVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SaveSlot1" type="TextureButton" parent="ColorRect/Panel" unique_id=1684883294]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 486.0
+offset_top = 128.0
+offset_right = 584.0
+offset_bottom = 184.0
+texture_normal = ExtResource("7_i8r4w")
+texture_pressed = ExtResource("8_2xqym")
+texture_hover = ExtResource("9_woxok")
+
+[node name="Label" type="Label" parent="ColorRect/Panel/SaveSlot1" unique_id=1090011077]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 32
+text = "Save"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SlotInfo1" type="Label" parent="ColorRect/Panel/SaveSlot1" unique_id=764000527]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -422.0
+offset_top = 12.0
+offset_right = -382.0
+offset_bottom = 35.0
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
+
+[node name="SaveSlot2" type="TextureButton" parent="ColorRect/Panel" unique_id=593975199]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 486.0
+offset_top = 230.0
+offset_right = 584.0
+offset_bottom = 286.0
+texture_normal = ExtResource("7_i8r4w")
+texture_pressed = ExtResource("8_2xqym")
+texture_hover = ExtResource("9_woxok")
+
+[node name="Label" type="Label" parent="ColorRect/Panel/SaveSlot2" unique_id=760426324]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 32
+text = "Save"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SlotInfo2" type="Label" parent="ColorRect/Panel/SaveSlot2" unique_id=1293315139]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -422.0
+offset_top = 12.0
+offset_right = -382.0
+offset_bottom = 35.0
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
+
+[node name="SaveSlot3" type="TextureButton" parent="ColorRect/Panel" unique_id=1284081916]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 486.0
+offset_top = 331.0
+offset_right = 584.0
+offset_bottom = 387.0
+texture_normal = ExtResource("7_i8r4w")
+texture_pressed = ExtResource("8_2xqym")
+texture_hover = ExtResource("9_woxok")
+
+[node name="Label" type="Label" parent="ColorRect/Panel/SaveSlot3" unique_id=2109928014]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 32
+text = "Save"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SlotInfo3" type="Label" parent="ColorRect/Panel/SaveSlot3" unique_id=1554125243]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -422.0
+offset_top = 12.0
+offset_right = -382.0
+offset_bottom = 35.0
+theme_override_fonts/font = ExtResource("6_78pur")
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
+
+[connection signal="pressed" from="ColorRect/Panel/CloseBtn" to="." method="_on_close_btn_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/SaveSlot1" to="." method="_on_save_slot_1_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/SaveSlot2" to="." method="_on_save_slot_2_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/SaveSlot3" to="." method="_on_save_slot_3_pressed"]

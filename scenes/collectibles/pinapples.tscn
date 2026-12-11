@@ -179,8 +179,9 @@ animations = [{
 }]
 
 [node name="Pinapples" unique_id=719825793 instance=ExtResource("1_ur60d")]
+fruit_group = 1
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=345131937]
 sprite_frames = SubResource("SpriteFrames_iwnta")
-animation = &"collected"
+animation = &"default"
 autoplay = "default"

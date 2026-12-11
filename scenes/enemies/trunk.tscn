@@ -368,10 +368,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8f371"]
-size = Vector2(18.333334, 1)
+size = Vector2(19, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3gbww"]
-size = Vector2(19, 24)
+size = Vector2(19, 20.666668)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lj0oc"]
 size = Vector2(18.333332, 24.000002)
@@ -390,7 +390,7 @@ position = Vector2(-0.5000005, -8.5)
 shape = SubResource("RectangleShape2D_8f371")
 
 [node name="HitBoxCol" parent="HitBox" parent_id_path=PackedInt32Array(1863414196) index="0" unique_id=803714912]
-position = Vector2(-0.5, 4)
+position = Vector2(-0.5, 5.666667)
 shape = SubResource("RectangleShape2D_3gbww")
 
 [node name="CollisionShape2D" parent="." index="3" unique_id=1814119240]

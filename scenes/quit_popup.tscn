@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://i3jyhnkbh2m5"]
+
+[ext_resource type="Texture2D" uid="uid://c6adam0nyc04q" path="res://assets/Menu/Menus, Popups/Quit_Popup.png" id="1_0b3xi"]
+[ext_resource type="Script" uid="uid://bels5h0tcsods" path="res://scripts/quit_popup.gd" id="1_1672o"]
+[ext_resource type="FontFile" uid="uid://cf0k5bmg2iil0" path="res://assets/Fonts/Square-Black.ttf" id="2_1672o"]
+[ext_resource type="Texture2D" uid="uid://c4dcyf2avbhx3" path="res://assets/Menu/Buttons/Confirm.png" id="3_1ucrv"]
+[ext_resource type="Texture2D" uid="uid://k718saeo0lq2" path="res://assets/Menu/Buttons/Confirm_Pressed.png" id="4_opp7w"]
+[ext_resource type="Texture2D" uid="uid://kn1y4n8dbs34" path="res://assets/Menu/Buttons/Confirm_Hover.png" id="5_wfgpd"]
+[ext_resource type="Texture2D" uid="uid://bry4g4phjbwsq" path="res://assets/Menu/Buttons/Close.png" id="6_24ib3"]
+[ext_resource type="Texture2D" uid="uid://dr3tnq8f4krgg" path="res://assets/Menu/Buttons/Close_Pressed.png" id="7_b8pn1"]
+[ext_resource type="Texture2D" uid="uid://ddqwo82hfmhnn" path="res://assets/Menu/Buttons/Close_Hover.png" id="8_71u30"]
+
+[node name="QuitPopup" type="CanvasLayer" unique_id=808422740]
+process_mode = 3
+script = ExtResource("1_1672o")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1138604297]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0.003921569, 0.11764706)
+
+[node name="Panel" type="TextureRect" parent="ColorRect" unique_id=1905614509]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -230.0
+offset_top = -120.0
+offset_right = 230.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_0b3xi")
+
+[node name="Label" type="Label" parent="ColorRect/Panel" unique_id=601897713]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -109.5
+offset_top = 32.0
+offset_right = 109.5
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_1672o")
+theme_override_font_sizes/font_size = 48
+text = "QUIT GAME?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ConfirmBtn" type="TextureButton" parent="ColorRect/Panel" unique_id=1003562751]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 96.0
+offset_top = 105.0
+offset_right = 190.0
+offset_bottom = 205.0
+focus_mode = 0
+texture_normal = ExtResource("3_1ucrv")
+texture_pressed = ExtResource("4_opp7w")
+texture_hover = ExtResource("5_wfgpd")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CloseBtn" type="TextureButton" parent="ColorRect/Panel" unique_id=1823823357]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 270.0
+offset_top = 105.0
+offset_right = 364.0
+offset_bottom = 205.0
+focus_mode = 0
+texture_normal = ExtResource("6_24ib3")
+texture_pressed = ExtResource("7_b8pn1")
+texture_hover = ExtResource("8_71u30")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="ColorRect/Panel/ConfirmBtn" to="." method="_on_confirm_btn_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/CloseBtn" to="." method="_on_close_btn_pressed"]

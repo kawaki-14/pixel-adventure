@@ -1,0 +1,676 @@
+[gd_scene format=3 uid="uid://n6pavsa3d81"]
+
+[ext_resource type="Script" uid="uid://bav8dybjpnbsm" path="res://scripts/skin_shop.gd" id="1_xw5rw"]
+[ext_resource type="Texture2D" uid="uid://dmugkl1begg34" path="res://assets/Menu/Menus, Popups/SkinShop.png" id="2_oolks"]
+[ext_resource type="Texture2D" uid="uid://bry4g4phjbwsq" path="res://assets/Menu/Buttons/Close.png" id="3_5v6rk"]
+[ext_resource type="Texture2D" uid="uid://dr3tnq8f4krgg" path="res://assets/Menu/Buttons/Close_Pressed.png" id="4_ihing"]
+[ext_resource type="Texture2D" uid="uid://ddqwo82hfmhnn" path="res://assets/Menu/Buttons/Close_Hover.png" id="5_cokck"]
+[ext_resource type="FontFile" uid="uid://cf0k5bmg2iil0" path="res://assets/Fonts/Square-Black.ttf" id="6_7rmrd"]
+[ext_resource type="Texture2D" uid="uid://dyhjob4cae5cy" path="res://assets/Main Characters/Virtual Guy/Idle (32x32).png" id="7_bb2ks"]
+[ext_resource type="Texture2D" uid="uid://cr3bhh5ovcxnu" path="res://assets/Menu/Buttons/Skin_Select.png" id="8_cj12b"]
+[ext_resource type="Texture2D" uid="uid://brd3ilb1n8msl" path="res://assets/Menu/Buttons/Skin_Selected.png" id="9_tnm0v"]
+[ext_resource type="Texture2D" uid="uid://ch00xbvlfp5d6" path="res://assets/Menu/Buttons/Skin_Select_Hover.png" id="10_yf6jg"]
+[ext_resource type="Texture2D" uid="uid://uvbsbewjog7p" path="res://assets/Menu/Buttons/Skin_Locked.png" id="11_oolks"]
+[ext_resource type="Texture2D" uid="uid://brthphmkp7fj8" path="res://assets/Main Characters/Pink Man/Idle (32x32).png" id="11_yajgi"]
+[ext_resource type="Texture2D" uid="uid://cx6joiy3kylmj" path="res://assets/Main Characters/Mask Dude/Idle (32x32).png" id="12_b4vsk"]
+[ext_resource type="Texture2D" uid="uid://bdvig33p0sewc" path="res://assets/Main Characters/Ninja Frog/Idle (32x32).png" id="13_5sf8t"]
+[ext_resource type="Texture2D" uid="uid://bgw3agp37wss3" path="res://assets/Items/Fruits/AppleIcon.png" id="13_cokck"]
+[ext_resource type="Texture2D" uid="uid://cojpdjils0j8c" path="res://assets/Items/Fruits/BananaIcon.png" id="15_7rmrd"]
+[ext_resource type="Texture2D" uid="uid://f6weh84omgvr" path="res://assets/Items/Fruits/KiwiIcon.png" id="17_bb2ks"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o2058"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y26c2"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0g27"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ce5rt"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t5yav"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_inxct"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tre5o"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3cd4"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52jk1"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mgb2h"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u45ll"]
+atlas = ExtResource("7_bb2ks")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1vivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o2058")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y26c2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g0g27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ce5rt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t5yav")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inxct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tre5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3cd4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52jk1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mgb2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u45ll")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_xw5rw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l7ah0"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcany"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_quswk"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwsj2"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sr7h5"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrcoa"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4y657"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5jv3"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bt3na"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbqyx"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y7po8"]
+atlas = ExtResource("11_yajgi")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8vrlf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l7ah0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcany")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_quswk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwsj2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sr7h5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lrcoa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4y657")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5jv3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bt3na")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbqyx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y7po8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ud0do"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_umhrt"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmyhj"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cd4ja"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_318yp"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_34ec1"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ahkvi"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdytv"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eao62"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_whhmd"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ye0dt"]
+atlas = ExtResource("12_b4vsk")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v5gy4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud0do")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_umhrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmyhj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cd4ja")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_318yp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34ec1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ahkvi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdytv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eao62")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_whhmd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ye0dt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3j2b0"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tsasy"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17i3b"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbs8h"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2hldo"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k8rcf"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gbebm"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqxif"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qfq6"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y64tg"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kfd6"]
+atlas = ExtResource("13_5sf8t")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qbdty"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3j2b0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tsasy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17i3b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lbs8h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2hldo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k8rcf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gbebm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xqxif")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qfq6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y64tg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0kfd6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="SkinShop" type="CanvasLayer" unique_id=116398713]
+script = ExtResource("1_xw5rw")
+red_fruit_icon = ExtResource("13_cokck")
+yellow_fruit_icon = ExtResource("15_7rmrd")
+green_fruit_icon = ExtResource("17_bb2ks")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=379819581]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 0.49803922)
+
+[node name="Panel" type="TextureRect" parent="ColorRect" unique_id=2121000660]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -490.0
+offset_top = -220.0
+offset_right = 390.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_oolks")
+
+[node name="CloseBtn" type="TextureButton" parent="ColorRect/Panel" unique_id=2070540094]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 811.0
+offset_top = 30.0
+offset_right = 856.0
+offset_bottom = 78.0
+texture_normal = ExtResource("3_5v6rk")
+texture_pressed = ExtResource("4_ihing")
+texture_hover = ExtResource("5_cokck")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SkinShopLabel" type="Label" parent="ColorRect/Panel" unique_id=1494924241]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -127.0
+offset_top = 32.0
+offset_right = 69.0
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 48
+text = "SKIN SHOP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VirtualGuy" type="Control" parent="ColorRect/Panel" unique_id=965920359]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Name" type="Label" parent="ColorRect/Panel/VirtualGuy" unique_id=838322834]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 292.0
+offset_right = 187.0
+offset_bottom = 328.00003
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "Virtual Guy"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ColorRect/Panel/VirtualGuy" unique_id=411636606]
+position = Vector2(114, 176)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_1vivr")
+autoplay = "default"
+
+[node name="VG_SelectBtn" type="TextureButton" parent="ColorRect/Panel/VirtualGuy" unique_id=1678051266]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 44.0
+offset_top = 340.0
+offset_right = 188.0
+offset_bottom = 396.0
+toggle_mode = true
+button_group = SubResource("ButtonGroup_xw5rw")
+texture_normal = ExtResource("8_cj12b")
+texture_pressed = ExtResource("9_tnm0v")
+texture_hover = ExtResource("10_yf6jg")
+texture_disabled = ExtResource("11_oolks")
+
+[node name="ContentBox" type="HBoxContainer" parent="ColorRect/Panel/VirtualGuy/VG_SelectBtn" unique_id=370403153]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="FruitIcon" type="TextureRect" parent="ColorRect/Panel/VirtualGuy/VG_SelectBtn/ContentBox" unique_id=80298631]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="State_Select" type="Label" parent="ColorRect/Panel/VirtualGuy/VG_SelectBtn/ContentBox" unique_id=193176984]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12941177, 0.12156863, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PinkMan" type="Control" parent="ColorRect/Panel" unique_id=922808201]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Name" type="Label" parent="ColorRect/Panel/PinkMan" unique_id=1847699976]
+layout_mode = 0
+offset_left = 276.0
+offset_top = 292.0
+offset_right = 390.0
+offset_bottom = 324.0
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "Pink Man"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ColorRect/Panel/PinkMan" unique_id=1795700122]
+position = Vector2(329.99997, 176)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_8vrlf")
+autoplay = "default"
+
+[node name="PM_SelectBtn" type="TextureButton" parent="ColorRect/Panel/PinkMan" unique_id=1013158208]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 260.0
+offset_top = 340.0
+offset_right = 404.0
+offset_bottom = 396.0
+toggle_mode = true
+button_group = SubResource("ButtonGroup_xw5rw")
+texture_normal = ExtResource("8_cj12b")
+texture_pressed = ExtResource("9_tnm0v")
+texture_hover = ExtResource("10_yf6jg")
+texture_disabled = ExtResource("11_oolks")
+
+[node name="ContentBox" type="HBoxContainer" parent="ColorRect/Panel/PinkMan/PM_SelectBtn" unique_id=2063673417]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="FruitIcon" type="TextureRect" parent="ColorRect/Panel/PinkMan/PM_SelectBtn/ContentBox" unique_id=1531237337]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="State_Select" type="Label" parent="ColorRect/Panel/PinkMan/PM_SelectBtn/ContentBox" unique_id=685620549]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12941177, 0.12156863, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MaskDude" type="Control" parent="ColorRect/Panel" unique_id=1490091547]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Name" type="Label" parent="ColorRect/Panel/MaskDude" unique_id=1214861798]
+layout_mode = 0
+offset_left = 485.0
+offset_top = 292.0
+offset_right = 620.0
+offset_bottom = 324.0
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "Mask Dude"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ColorRect/Panel/MaskDude" unique_id=1538020899]
+position = Vector2(548.00006, 176)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_v5gy4")
+autoplay = "default"
+
+[node name="MD_SelectBtn" type="TextureButton" parent="ColorRect/Panel/MaskDude" unique_id=887911192]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 480.0
+offset_top = 340.0
+offset_right = 624.0
+offset_bottom = 396.0
+toggle_mode = true
+button_group = SubResource("ButtonGroup_xw5rw")
+texture_normal = ExtResource("8_cj12b")
+texture_pressed = ExtResource("9_tnm0v")
+texture_hover = ExtResource("10_yf6jg")
+texture_disabled = ExtResource("11_oolks")
+
+[node name="ContentBox" type="HBoxContainer" parent="ColorRect/Panel/MaskDude/MD_SelectBtn" unique_id=403885867]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="FruitIcon" type="TextureRect" parent="ColorRect/Panel/MaskDude/MD_SelectBtn/ContentBox" unique_id=756451920]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="State_Select" type="Label" parent="ColorRect/Panel/MaskDude/MD_SelectBtn/ContentBox" unique_id=774564423]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12941177, 0.12156863, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NinjaFrog" type="Control" parent="ColorRect/Panel" unique_id=155100852]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Name" type="Label" parent="ColorRect/Panel/NinjaFrog" unique_id=1033849379]
+layout_mode = 0
+offset_left = 701.0
+offset_top = 292.0
+offset_right = 827.0
+offset_bottom = 324.0
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "Ninja Frog"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ColorRect/Panel/NinjaFrog" unique_id=728266022]
+position = Vector2(761, 176)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_qbdty")
+autoplay = "default"
+
+[node name="NF_SelectBtn" type="TextureButton" parent="ColorRect/Panel/NinjaFrog" unique_id=1082096252]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 692.0
+offset_top = 340.0
+offset_right = 836.0
+offset_bottom = 396.0
+toggle_mode = true
+button_group = SubResource("ButtonGroup_xw5rw")
+texture_normal = ExtResource("8_cj12b")
+texture_pressed = ExtResource("9_tnm0v")
+texture_hover = ExtResource("10_yf6jg")
+texture_disabled = ExtResource("11_oolks")
+
+[node name="ContentBox" type="HBoxContainer" parent="ColorRect/Panel/NinjaFrog/NF_SelectBtn" unique_id=1512111518]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="FruitIcon" type="TextureRect" parent="ColorRect/Panel/NinjaFrog/NF_SelectBtn/ContentBox" unique_id=528647254]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="State_Select" type="Label" parent="ColorRect/Panel/NinjaFrog/NF_SelectBtn/ContentBox" unique_id=435566234]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12941177, 0.12156863, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("6_7rmrd")
+theme_override_font_sizes/font_size = 32
+text = "SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="ColorRect/Panel/CloseBtn" to="." method="_on_close_btn_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/VirtualGuy/VG_SelectBtn" to="." method="_on_vg_select_btn_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/PinkMan/PM_SelectBtn" to="." method="_on_pm_select_btn_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/MaskDude/MD_SelectBtn" to="." method="_on_md_select_btn_pressed"]
+[connection signal="pressed" from="ColorRect/Panel/NinjaFrog/NF_SelectBtn" to="." method="_on_nf_select_btn_pressed"]

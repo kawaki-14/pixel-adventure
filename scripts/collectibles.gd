@@ -1,6 +1,8 @@
 extends Area2D
 
-signal collected
+signal collected(group: SignalBus.FruitGroup)
+
+@export var fruit_group: SignalBus.FruitGroup = SignalBus.FruitGroup.GROUP_1_RED
 
 func _ready() -> void:
 	# Randomize each collectibles' speed
@@ -9,7 +11,7 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		# Send signal to main
-		collected.emit()
+		collected.emit(fruit_group)
 		
 		# Play sound & animations then delete
 		$AnimatedSprite2D.play("collected")

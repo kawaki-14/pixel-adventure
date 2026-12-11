@@ -358,10 +358,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lsgss"]
-size = Vector2(25.000002, 1.6666667)
+size = Vector2(25.666668, 1.6666667)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v0vb7"]
-size = Vector2(25.666668, 18.666668)
+size = Vector2(25.666668, 15.333334)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dju2a"]
 size = Vector2(25, 18.666668)
@@ -387,11 +387,11 @@ animation = &"shell_idle"
 autoplay = "idle"
 
 [node name="HurtBoxCol" parent="HurtBox" parent_id_path=PackedInt32Array(257319027) index="0" unique_id=1797552535]
-position = Vector2(-0.16666651, -7.166667)
+position = Vector2(-0.16666698, -7.166667)
 shape = SubResource("RectangleShape2D_lsgss")
 
 [node name="HitBoxCol" parent="HitBox" parent_id_path=PackedInt32Array(1863414196) index="0" unique_id=803714912]
-position = Vector2(-0.16666603, 2.6666665)
+position = Vector2(-0.16666603, 4.3333335)
 shape = SubResource("RectangleShape2D_v0vb7")
 
 [node name="CollisionShape2D" parent="." index="3" unique_id=1814119240]

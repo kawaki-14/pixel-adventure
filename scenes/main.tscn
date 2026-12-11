@@ -39,4 +39,7 @@ offset_bottom = 720.0
 color = Color(0.12941177, 0.12156863, 0.1882353, 1)
 metadata/_edit_use_anchors_ = true
 
-[node name="SettingsMenu" parent="." unique_id=912041204 instance=ExtResource("5_tefeu")]
+[node name="SettingsMenu" parent="." unique_id=1962609875 instance=ExtResource("5_tefeu")]
+unique_name_in_owner = true
+visible = false
+is_in_game = true

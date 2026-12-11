@@ -1,217 +1,440 @@
 [gd_scene format=3 uid="uid://bui2ooemttppx"]
 
 [ext_resource type="FontFile" uid="uid://cf0k5bmg2iil0" path="res://assets/Fonts/Square-Black.ttf" id="1_cr101"]
+[ext_resource type="Texture2D" uid="uid://q5j862m1cuht" path="res://assets/Menu/Menus, Popups/Settingmenu.png" id="1_lwwgp"]
 [ext_resource type="Script" uid="uid://x2843fn7a5tj" path="res://scripts/settings_menu.gd" id="1_wswnh"]
+[ext_resource type="Texture2D" uid="uid://bw72gyr2tuwiv" path="res://assets/Menu/Menus, Popups/AudioTab_Active.png" id="2_bgjg7"]
+[ext_resource type="Texture2D" uid="uid://3tejsie43ipa" path="res://assets/Menu/Menus, Popups/Controls_Inactive.png" id="3_48ojb"]
+[ext_resource type="Texture2D" uid="uid://cth5rdghxogki" path="res://assets/Menu/Menus, Popups/ControlsTab_Active.png" id="4_n35ux"]
+[ext_resource type="Texture2D" uid="uid://br0cj2lss53sx" path="res://assets/Menu/Menus, Popups/Audio_Inactive.png" id="5_fb6cq"]
+[ext_resource type="Texture2D" uid="uid://bry4g4phjbwsq" path="res://assets/Menu/Buttons/Close.png" id="7_fb6cq"]
+[ext_resource type="Texture2D" uid="uid://ct710815xal8c" path="res://assets/Menu/Buttons/Key_Bind.png" id="7_vlw5p"]
+[ext_resource type="Texture2D" uid="uid://dr3tnq8f4krgg" path="res://assets/Menu/Buttons/Close_Pressed.png" id="8_2ctot"]
+[ext_resource type="Texture2D" uid="uid://csk65c3wyjr8n" path="res://assets/Menu/Buttons/Key_Bind_Pressed.png" id="8_fmx0a"]
+[ext_resource type="Texture2D" uid="uid://ddqwo82hfmhnn" path="res://assets/Menu/Buttons/Close_Hover.png" id="9_jrqig"]
+[ext_resource type="Texture2D" uid="uid://bxhnt0uiecmnw" path="res://assets/Menu/Buttons/Key_Bind_Hover.png" id="9_ojcm3"]
+[ext_resource type="Texture2D" uid="uid://bide26al8ogie" path="res://assets/Menu/Buttons/Save.png" id="10_75x6d"]
+[ext_resource type="Texture2D" uid="uid://cym26e2wr28i5" path="res://assets/Menu/Buttons/Save_Pressed.png" id="11_x0dr5"]
+[ext_resource type="Texture2D" uid="uid://b1g7hhdrhotiw" path="res://assets/Menu/Buttons/Save_Hover.png" id="12_gdgfw"]
+[ext_resource type="Texture2D" uid="uid://cye6syv8vld3x" path="res://assets/Menu/Buttons/Load.png" id="13_vymnv"]
+[ext_resource type="Texture2D" uid="uid://dxutwo5fsmwoo" path="res://assets/Menu/Buttons/Load_Pressed.png" id="14_2tyyr"]
+[ext_resource type="Texture2D" uid="uid://kpmn4yl0giw" path="res://assets/Menu/Buttons/Load_Hover.png" id="15_wambi"]
+[ext_resource type="Texture2D" uid="uid://bhy068oeav85e" path="res://assets/Menu/Buttons/Quit.png" id="16_vymnv"]
+[ext_resource type="Texture2D" uid="uid://53uvf28lbvj6" path="res://assets/Menu/Buttons/Quit_Pressed.png" id="17_2tyyr"]
+[ext_resource type="Texture2D" uid="uid://c3ygljbx20qqq" path="res://assets/Menu/Buttons/Quit_Hover.png" id="18_wambi"]
+[ext_resource type="Texture2D" uid="uid://bosg3bpuaytw" path="res://assets/Menu/Buttons/Home.png" id="23_0xvj3"]
+[ext_resource type="Texture2D" uid="uid://ba372wwvxn2v5" path="res://assets/Menu/Buttons/Home_Pressed.png" id="24_ba8q1"]
+[ext_resource type="Texture2D" uid="uid://dciouvmuge0i4" path="res://assets/Menu/Buttons/Home_Hover.png" id="25_rockl"]
+[ext_resource type="Texture2D" uid="uid://c1s4sj7wrsrcn" path="res://assets/Menu/Buttons/Restart.png" id="26_mtud4"]
+[ext_resource type="Texture2D" uid="uid://b0jhtn5t0v8s" path="res://assets/Menu/Buttons/Restart_Pressed.png" id="27_s0vrw"]
+[ext_resource type="Texture2D" uid="uid://b6x6ho36p00aj" path="res://assets/Menu/Buttons/Restart_Hover.png" id="28_jqo53"]
+[ext_resource type="PackedScene" uid="uid://i3jyhnkbh2m5" path="res://scenes/quit_popup.tscn" id="29_ba8q1"]
+[ext_resource type="PackedScene" uid="uid://cgned2sa5t6e5" path="res://scenes/save_menu.tscn" id="30_rockl"]
+[ext_resource type="PackedScene" uid="uid://dwu8q3jylce5w" path="res://scenes/load_menu.tscn" id="31_mtud4"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
-bg_color = Color(0.12941177, 0.14509805, 0.16078432, 1)
-border_width_left = 4
-border_width_top = 4
-border_width_right = 4
-border_width_bottom = 4
-border_color = Color(1, 0.49411765, 0, 1)
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_05p07"]
-load_path = "res://.godot/imported/Close.png-77c8eb906e66589004645df3974b508b.ctex"
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5gy4"]
-content_margin_left = 171.0
-content_margin_right = 171.0
-bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8vrlf"]
-content_margin_left = 171.0
-content_margin_right = 171.0
-bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-
-[node name="SettingsMenu" type="CanvasLayer" unique_id=912041204]
+[node name="SettingsMenu" type="CanvasLayer" unique_id=1962609875]
+process_mode = 3
 script = ExtResource("1_wswnh")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=759313921]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1625526487]
+offset_right = 1280.0
+offset_bottom = 720.0
 color = Color(0, 0, 0, 0.49803922)
 
-[node name="PanelContainer" type="PanelContainer" parent="." unique_id=617976633]
-custom_minimum_size = Vector2(400, 300)
+[node name="MainPanel" type="TextureRect" parent="ColorRect" unique_id=946253004]
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -422.5
-offset_top = -245.5
-offset_right = 422.5
-offset_bottom = 245.5
+offset_left = -380.0
+offset_top = -240.0
+offset_right = 380.0
+offset_bottom = 240.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_1vivr")
+texture = ExtResource("1_lwwgp")
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=386400398]
-layout_mode = 2
-theme_override_constants/margin_left = 20
-theme_override_constants/margin_top = 20
-theme_override_constants/margin_right = 20
-theme_override_constants/margin_bottom = 20
-
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=717925231]
-layout_mode = 2
-
-[node name="Header" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1868957967]
-layout_mode = 2
-alignment = 1
-
-[node name="Title" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=1720727504]
-layout_mode = 2
-size_flags_horizontal = 3
+[node name="SettingsLabel" type="Label" parent="ColorRect/MainPanel" unique_id=641923892]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 27.0
+offset_right = 669.0
+offset_bottom = 87.0
 theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 64
+theme_override_font_sizes/font_size = 48
 text = "SETTINGS"
 horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="CloseBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=308534121]
+[node name="AudioPanel" type="TextureRect" parent="ColorRect/MainPanel" unique_id=621742012]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(64, 32)
-layout_mode = 2
-icon = SubResource("CompressedTexture2D_05p07")
-icon_alignment = 1
-expand_icon = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -372.0
+offset_top = -134.0
+offset_right = 372.0
+offset_bottom = 134.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bgjg7")
 
-[node name="TabContainer" type="TabContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=554167233]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 20
-theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_v5gy4")
-theme_override_styles/tab_selected = SubResource("StyleBoxFlat_8vrlf")
-tab_alignment = 1
-current_tab = 0
+[node name="ControlsInactiveCap" type="TextureRect" parent="ColorRect/MainPanel/AudioPanel" unique_id=605953885]
+layout_mode = 0
+offset_left = 401.0
+offset_top = 4.0
+offset_right = 691.0
+offset_bottom = 44.0
+texture = ExtResource("3_48ojb")
 
-[node name="Audio" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=2068857784]
-layout_mode = 2
-theme_override_constants/margin_left = 24
-theme_override_constants/margin_top = 16
-theme_override_constants/margin_right = 24
-theme_override_constants/margin_bottom = 16
-metadata/_tab_index = 0
-
-[node name="AudioContents" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio" unique_id=1958256417]
-layout_mode = 2
-theme_override_constants/separation = 20
-alignment = 1
-
-[node name="MasterVolume" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=1235766470]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 48
-text = "Master Volume"
-
-[node name="MasterSlider" type="HSlider" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=124334119]
+[node name="BGMSlider" type="HSlider" parent="ColorRect/MainPanel/AudioPanel" unique_id=1836758675]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(250, 24)
-layout_mode = 2
-step = 10.0
-value = 100.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = -11.0
+offset_right = 325.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+max_value = 1.0
+step = 0.01
+value = 1.0
 
-[node name="BGMVolume" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=1216762645]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 48
-text = "BGM Volume"
-
-[node name="BGMSlider" type="HSlider" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Audio/AudioContents" unique_id=332979044]
+[node name="MasterSlider" type="HSlider" parent="ColorRect/MainPanel/AudioPanel" unique_id=1773858800]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(250, 24)
-layout_mode = 2
-step = 10.0
-value = 100.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = 81.0
+offset_right = 325.0
+offset_bottom = 97.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+max_value = 1.0
+step = 0.01
+value = 1.0
 
-[node name="Controls" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=272780475]
-visible = false
-layout_mode = 2
-theme_override_constants/margin_left = 24
-theme_override_constants/margin_top = 16
-theme_override_constants/margin_right = 24
-theme_override_constants/margin_bottom = 16
-metadata/_tab_index = 1
-
-[node name="ControlsGrid" type="GridContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls" unique_id=1971199677]
-layout_mode = 2
-size_flags_vertical = 4
-theme_override_constants/h_separation = 24
-theme_override_constants/v_separation = 16
-columns = 2
-
-[node name="Left" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=790083356]
-layout_mode = 2
-size_flags_horizontal = 3
+[node name="BGMLabel" type="Label" parent="ColorRect/MainPanel/AudioPanel" unique_id=1657663712]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 91.0
+offset_right = 197.0
+offset_bottom = 127.0
 theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 48
-text = "Move Left"
+theme_override_font_sizes/font_size = 36
+text = "BGM Slider"
 
-[node name="LeftBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=1660101213]
+[node name="MasterLabel" type="Label" parent="ColorRect/MainPanel/AudioPanel" unique_id=1789180086]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 183.0
+offset_right = 233.0
+offset_bottom = 219.0
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 36
+text = "Master Slider"
+
+[node name="ControlsPanel" type="TextureRect" parent="ColorRect/MainPanel" unique_id=2081371717]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(128, 32)
-layout_mode = 2
-size_flags_horizontal = 10
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -372.0
+offset_top = -134.0
+offset_right = 372.0
+offset_bottom = 134.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_n35ux")
+
+[node name="AudioInactiveCap" type="TextureRect" parent="ColorRect/MainPanel/ControlsPanel" unique_id=689424409]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 4.0
+offset_right = 357.0
+offset_bottom = 44.0
+texture = ExtResource("5_fb6cq")
+
+[node name="LeftKeyBtn" type="TextureButton" parent="ColorRect/MainPanel/ControlsPanel" unique_id=2141970232]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 595.0
+offset_top = 76.0
+offset_right = 715.0
+offset_bottom = 116.0
+focus_mode = 0
+texture_normal = ExtResource("7_vlw5p")
+texture_pressed = ExtResource("8_fmx0a")
+texture_hover = ExtResource("9_ojcm3")
+
+[node name="Label" type="Label" parent="ColorRect/MainPanel/ControlsPanel/LeftKeyBtn" unique_id=32588594]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.11764706, 0.11764706, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_cr101")
 theme_override_font_sizes/font_size = 32
-text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="Right" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=992418346]
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 48
-text = "Move Right"
-
-[node name="RightBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=1525950913]
+[node name="RightKeyBtn" type="TextureButton" parent="ColorRect/MainPanel/ControlsPanel" unique_id=1758434572]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(128, 32)
-layout_mode = 2
-size_flags_horizontal = 10
+layout_mode = 0
+offset_left = 595.0
+offset_top = 138.0
+offset_right = 715.0
+offset_bottom = 178.0
+focus_mode = 0
+texture_normal = ExtResource("7_vlw5p")
+texture_pressed = ExtResource("8_fmx0a")
+texture_hover = ExtResource("9_ojcm3")
+
+[node name="Label" type="Label" parent="ColorRect/MainPanel/ControlsPanel/RightKeyBtn" unique_id=47551119]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.11764706, 0.11764706, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_cr101")
 theme_override_font_sizes/font_size = 32
-text = "D"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="Jump" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=1655118959]
-layout_mode = 2
-size_flags_horizontal = 3
+[node name="JumpKeyBtn" type="TextureButton" parent="ColorRect/MainPanel/ControlsPanel" unique_id=84695609]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 595.0
+offset_top = 200.0
+offset_right = 715.0
+offset_bottom = 240.0
+focus_mode = 0
+texture_normal = ExtResource("7_vlw5p")
+texture_pressed = ExtResource("8_fmx0a")
+texture_hover = ExtResource("9_ojcm3")
+
+[node name="Label" type="Label" parent="ColorRect/MainPanel/ControlsPanel/JumpKeyBtn" unique_id=1439651406]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.11764706, 0.11764706, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 48
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftKeyLabel" type="Label" parent="ColorRect/MainPanel/ControlsPanel" unique_id=1361475007]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 80.0
+offset_right = 94.0
+offset_bottom = 116.0
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 36
+text = "Left"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RightKeyLabel" type="Label" parent="ColorRect/MainPanel/ControlsPanel" unique_id=907824057]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 142.0
+offset_right = 113.0
+offset_bottom = 178.0
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 36
+text = "Right"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="JumpKeyLabel" type="Label" parent="ColorRect/MainPanel/ControlsPanel" unique_id=616634403]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 204.0
+offset_right = 117.0
+offset_bottom = 240.0
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 36
 text = "Jump"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="JumpBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid" unique_id=465629902]
+[node name="AudioTabBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=131068104]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(128, 32)
-layout_mode = 2
-size_flags_horizontal = 10
-theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 32
-text = "W"
+layout_mode = 0
+offset_left = 62.0
+offset_top = 110.0
+offset_right = 365.0
+offset_bottom = 150.0
 
-[node name="QuitBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1572576036]
+[node name="ControlsTabBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=984930831]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(160, 32)
-layout_mode = 2
-size_flags_horizontal = 8
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_cr101")
-theme_override_font_sizes/font_size = 32
-text = "QUIT GAME"
+layout_mode = 0
+offset_left = 409.0
+offset_top = 110.0
+offset_right = 699.0
+offset_bottom = 150.0
 
-[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/Header/CloseBtn" to="." method="_on_close_btn_pressed"]
-[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid/LeftBtn" to="." method="_on_left_btn_pressed"]
-[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid/RightBtn" to="." method="_on_right_btn_pressed"]
-[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Controls/ControlsGrid/JumpBtn" to="." method="_on_jump_btn_pressed"]
-[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/QuitBtn" to="." method="_on_quit_btn_pressed"]
+[node name="CloseBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=1133874581]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 690.0
+offset_top = 30.0
+offset_right = 735.0
+offset_bottom = 78.0
+focus_mode = 0
+texture_normal = ExtResource("7_fb6cq")
+texture_pressed = ExtResource("8_2ctot")
+texture_hover = ExtResource("9_jrqig")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SaveBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=1484373503]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 300.0
+offset_top = 390.0
+offset_right = 363.0
+offset_bottom = 456.0
+texture_normal = ExtResource("10_75x6d")
+texture_pressed = ExtResource("11_x0dr5")
+texture_hover = ExtResource("12_gdgfw")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="LoadBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=1771794857]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 397.0
+offset_top = 390.0
+offset_right = 460.0
+offset_bottom = 456.0
+texture_normal = ExtResource("13_vymnv")
+texture_pressed = ExtResource("14_2tyyr")
+texture_hover = ExtResource("15_wambi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="QuitBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=1863583152]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 690.0
+offset_top = 400.0
+offset_right = 735.0
+offset_bottom = 448.0
+texture_normal = ExtResource("16_vymnv")
+texture_pressed = ExtResource("17_2tyyr")
+texture_hover = ExtResource("18_wambi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="AudioTabLabel" type="Label" parent="ColorRect/MainPanel" unique_id=456770871]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 66.0
+offset_top = 118.0
+offset_right = 361.0
+offset_bottom = 154.0
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 36
+text = "AUDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ControlsTabLabel" type="Label" parent="ColorRect/MainPanel" unique_id=1967122961]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 413.0
+offset_top = 118.0
+offset_right = 695.0
+offset_bottom = 150.0
+theme_override_fonts/font = ExtResource("1_cr101")
+theme_override_font_sizes/font_size = 36
+text = "CONTROLS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HomeBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=1972986718]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 300.0
+offset_top = 390.0
+offset_right = 363.0
+offset_bottom = 456.0
+texture_normal = ExtResource("23_0xvj3")
+texture_pressed = ExtResource("24_ba8q1")
+texture_hover = ExtResource("25_rockl")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RestartBtn" type="TextureButton" parent="ColorRect/MainPanel" unique_id=1466307376]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 397.0
+offset_top = 390.0
+offset_right = 460.0
+offset_bottom = 456.0
+texture_normal = ExtResource("26_mtud4")
+texture_pressed = ExtResource("27_s0vrw")
+texture_hover = ExtResource("28_jqo53")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="QuitPopup" parent="ColorRect" unique_id=808422740 instance=ExtResource("29_ba8q1")]
+unique_name_in_owner = true
+layer = 20
+visible = false
+
+[node name="SaveMenu" parent="ColorRect" unique_id=798999187 instance=ExtResource("30_rockl")]
+unique_name_in_owner = true
+visible = false
+
+[node name="LoadMenu" parent="ColorRect" unique_id=1649089054 instance=ExtResource("31_mtud4")]
+unique_name_in_owner = true
+visible = false
+
+[connection signal="value_changed" from="ColorRect/MainPanel/AudioPanel/BGMSlider" to="." method="_on_bgm_slider_value_changed"]
+[connection signal="value_changed" from="ColorRect/MainPanel/AudioPanel/MasterSlider" to="." method="_on_master_slider_value_changed"]
+[connection signal="pressed" from="ColorRect/MainPanel/ControlsPanel/LeftKeyBtn" to="." method="_on_left_key_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/ControlsPanel/RightKeyBtn" to="." method="_on_right_key_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/ControlsPanel/JumpKeyBtn" to="." method="_on_jump_key_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/CloseBtn" to="." method="_on_close_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/SaveBtn" to="." method="_on_save_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/LoadBtn" to="." method="_on_load_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/QuitBtn" to="." method="_on_quit_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/HomeBtn" to="." method="_on_home_btn_pressed"]
+[connection signal="pressed" from="ColorRect/MainPanel/RestartBtn" to="." method="_on_restart_btn_pressed"]

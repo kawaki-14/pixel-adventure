@@ -182,10 +182,9 @@ animations = [{
 size = Vector2(18, 11.333334)
 
 [node name="Melon" unique_id=719825793 instance=ExtResource("1_rb3om")]
-scale = Vector2(3, 3)
+fruit_group = 2
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=345131937]
-texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_76p8w")
 animation = &"default"
 autoplay = "default"

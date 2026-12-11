@@ -182,10 +182,9 @@ animations = [{
 radius = 7.0
 
 [node name="Kiwi" unique_id=719825793 instance=ExtResource("1_jeb7n")]
-scale = Vector2(3, 3)
+fruit_group = 2
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=345131937]
-texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_m0eeu")
 animation = &"default"
 autoplay = "default"
