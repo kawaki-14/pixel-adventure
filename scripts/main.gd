@@ -101,6 +101,12 @@ func _on_flag_entered() -> void:
 	SignalBus.record_level_clear(level, level_timer)
 	SignalBus.add_fruits(level_fruits)
 	_reset_level_fruits()
+	 
+	var next_level_path = "res://scenes/levels/level%s.tscn" % (level + 1)
+	if not ResourceLoader.exists(next_level_path):
+		await _fade(1.0)
+		get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+		return
 	
 	level += 1
 	SignalBus.selected_level = level

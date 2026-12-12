@@ -1400,74 +1400,6 @@ position = Vector2(436, 179)
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=642357184]
 
-[node name="GameName" type="Label" parent="HUD" unique_id=296365793]
-anchors_preset = 12
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 88.0
-offset_top = -632.0
-offset_right = -790.0
-offset_bottom = -437.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_fonts/font = ExtResource("4_tbmy8")
-theme_override_font_sizes/font_size = 96
-text = "Pixel
-Adventure"
-vertical_alignment = 1
-
-[node name="Start" type="Label" parent="HUD" unique_id=1883061423]
-anchors_preset = -1
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 344.0
-offset_top = -152.0
-offset_right = -844.0
-offset_bottom = -104.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_fonts/font = ExtResource("4_tbmy8")
-theme_override_font_sizes/font_size = 48
-text = "Start"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Skins" type="Label" parent="HUD" unique_id=1084613313]
-anchors_preset = -1
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 218.0
-offset_top = -152.0
-offset_right = -959.0
-offset_bottom = -104.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_fonts/font = ExtResource("4_tbmy8")
-theme_override_font_sizes/font_size = 48
-text = "Skins"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Levels" type="Label" parent="HUD" unique_id=627339988]
-anchors_preset = -1
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 81.0
-offset_top = -152.0
-offset_right = -1079.0
-offset_bottom = -104.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_fonts/font = ExtResource("4_tbmy8")
-theme_override_font_sizes/font_size = 48
-text = "Levels"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="HowToPlay" type="ColorRect" parent="HUD" unique_id=771043592]
 offset_left = 793.0
 offset_top = 448.0
@@ -1622,6 +1554,60 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 39.0
 
+[node name="Start2" type="Label" parent="HUD/ButtonManager" unique_id=1883061423]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 344.0
+offset_top = 529.0
+offset_right = 396.0
+offset_bottom = 577.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_tbmy8")
+theme_override_font_sizes/font_size = 48
+text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Skins2" type="Label" parent="HUD/ButtonManager" unique_id=1084613313]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 218.0
+offset_top = 529.0
+offset_right = 281.0
+offset_bottom = 577.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_tbmy8")
+theme_override_font_sizes/font_size = 48
+text = "Skins"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Levels" type="Label" parent="HUD/ButtonManager" unique_id=627339988]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 81.0
+offset_top = 529.0
+offset_right = 161.0
+offset_bottom = 577.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_tbmy8")
+theme_override_font_sizes/font_size = 48
+text = "Levels"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="Start" type="TextureButton" parent="HUD/ButtonManager" unique_id=863555206]
 layout_mode = 0
 offset_left = 357.0
@@ -1665,6 +1651,24 @@ scale = Vector2(3, 3)
 texture_normal = ExtResource("3_rtw2f")
 texture_pressed = ExtResource("10_flqon")
 texture_hover = ExtResource("11_rcqid")
+
+[node name="GameName" type="Label" parent="HUD/ButtonManager" unique_id=296365793]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 88.0
+offset_top = 49.0
+offset_right = 435.0
+offset_bottom = 244.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_tbmy8")
+theme_override_font_sizes/font_size = 96
+text = "Pixel
+Adventure"
+vertical_alignment = 1
 
 [node name="Group1Label" type="Label" parent="HUD" unique_id=1447411236]
 unique_name_in_owner = true

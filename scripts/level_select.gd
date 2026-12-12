@@ -18,10 +18,7 @@ func _ready() -> void:
 			btn.pressed.connect(_on_level_selected.bind(level_num))
 
 func _input(event: InputEvent) -> void:
-	# Allow pressing ESC to return when this screen is visible
-	if visible and event.is_action_pressed("ui_cancel"):
-		_on_back_btn_pressed()
-		get_viewport().set_input_as_handled()
+	return
 
 func _on_level_selected(level_num: int) -> void:
 	SignalBus.selected_level = level_num

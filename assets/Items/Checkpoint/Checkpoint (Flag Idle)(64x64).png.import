@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vsmgywgkucm5"
-path="res://.godot/imported/Bullet.png-41383027a16c0de577bf5271d44cc467.ctex"
+uid="uid://4mkqyiu6e2lg"
+path="res://.godot/imported/Checkpoint (Flag Idle)(64x64).png-c374d45c7cdd21b82f70df498bdf8a9f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Enemies/Plant/Bullet.png"
-dest_files=["res://.godot/imported/Bullet.png-41383027a16c0de577bf5271d44cc467.ctex"]
+source_file="res://assets/Items/Checkpoint/Checkpoint (Flag Idle)(64x64).png"
+dest_files=["res://.godot/imported/Checkpoint (Flag Idle)(64x64).png-c374d45c7cdd21b82f70df498bdf8a9f.ctex"]
 
 [params]
 

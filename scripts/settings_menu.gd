@@ -83,10 +83,6 @@ func _input(event: InputEvent) -> void:
 		get_viewport().gui_release_focus()
 
 func _unhandled_input(event: InputEvent) -> void:
-	# Allow ESC key to toggle settings/pause menu ONLY when inside gameplay levels
-	if not is_in_game:
-		return
-		
 	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:
 		get_viewport().set_input_as_handled()
 		if visible:

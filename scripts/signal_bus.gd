@@ -153,6 +153,10 @@ func _unhandled_input(event: InputEvent) -> void:
 	# Press F12 anytime in-game to inspect all 3 save files in the Output console
 	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F12:
 		debug_inspect_saves()
+	
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F11:
+		get_viewport().set_input_as_handled()
+		_toggle_fullscreen()
 
 func debug_inspect_saves() -> void:
 	# Loop through slots 1 to 3, read binary data, and print as readable JSON
@@ -167,3 +171,10 @@ func debug_inspect_saves() -> void:
 			var raw_data = file.get_var()
 			# Format the Dictionary with tab indentation for clear inspection
 			print("=== SAVE SLOT %d ===\n%s" % [slot, JSON.stringify(raw_data, "\t")])
+
+func _toggle_fullscreen() -> void:
+	var current_mode := DisplayServer.window_get_mode()
+	if current_mode == DisplayServer.WINDOW_MODE_FULLSCREEN or current_mode == DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN:
+		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+	else:
+		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)

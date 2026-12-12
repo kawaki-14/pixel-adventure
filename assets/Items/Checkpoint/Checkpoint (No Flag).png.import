@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://th4ytyjf5lax"
-path="res://.godot/imported/Hit (34x44).png-4c121bc7ea9c82de977af1891b3b9e8f.ctex"
+uid="uid://bt67pil7xtq84"
+path="res://.godot/imported/Checkpoint (No Flag).png-707985080d4527f1663d690d5646c724.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Enemies/Bunny/Hit (34x44).png"
-dest_files=["res://.godot/imported/Hit (34x44).png-4c121bc7ea9c82de977af1891b3b9e8f.ctex"]
+source_file="res://assets/Items/Checkpoint/Checkpoint (No Flag).png"
+dest_files=["res://.godot/imported/Checkpoint (No Flag).png-707985080d4527f1663d690d5646c724.ctex"]
 
 [params]
 
