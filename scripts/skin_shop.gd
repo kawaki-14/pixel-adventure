@@ -15,9 +15,9 @@ extends CanvasLayer
 
 var skin_prices: Dictionary = {
 	"virtual_guy": { "group": SignalBus.FruitGroup.GROUP_1_RED, "cost": 0 },
-	"pink_man": { "group": SignalBus.FruitGroup.GROUP_1_RED, "cost": 45 },
-	"mask_dude": { "group": SignalBus.FruitGroup.GROUP_2_YELLOW, "cost": 35 },
-	"ninja_frog": { "group": SignalBus.FruitGroup.GROUP_3_GREEN, "cost": 25 }
+	"pink_man": { "group": SignalBus.FruitGroup.GROUP_1_RED, "cost": 50 },
+	"mask_dude": { "group": SignalBus.FruitGroup.GROUP_2_YELLOW, "cost": 65 },
+	"ninja_frog": { "group": SignalBus.FruitGroup.GROUP_3_GREEN, "cost": 50 }
 }
 
 func _ready() -> void:
